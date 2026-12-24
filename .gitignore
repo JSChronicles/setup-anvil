@@ -90,9 +90,10 @@ typings/
 # DynamoDB Local files
 .dynamodb/
 
-# OS metadata
+# Operating systems
 .DS_Store
 Thumbs.db
+Desktop.ini
 
 # Ignore built ts files
 __tests__/runner/*
