@@ -38,7 +38,7 @@
     "typecheck": "tsc --noEmit",
     "all": "npm run format:write && npm run lint && npm run typecheck && npm run test && npm run build"
   },
-  "license": "MIT",
+  "license": "(MIT OR Apache-2.0)",
   "dependencies": {
     "@actions/core": "^3.0.1",
     "yaml": "^2.9.1"
