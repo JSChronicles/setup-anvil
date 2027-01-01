@@ -43,7 +43,7 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .node-version
           cache: npm
@@ -154,7 +154,7 @@ jobs:
       - name: Create template dispatch token
         if: steps.release.outputs.released == 'true'
         id: template-token
-        uses: actions/create-github-app-token@v3.4.0
+        uses: actions/create-github-app-token@v3.5.0
         with:
           client-id: ${{ secrets.DOWNSTREAM_BOT_CLIENT_ID }}
           private-key: ${{ secrets.DOWNSTREAM_BOT_PRIVATE_KEY }}
